@@ -1,6 +1,8 @@
-### Franco Diaz — Computer Engineering Student (UNC)
+### Franco Diaz — Computer Engineering Student (UNC) & IT Technician
 
-Focused on **embedded systems, low-level firmware (C/C++, Assembly), digital electronics, and industrial automation**. Interested in integrating hardware, real-time control, and reliable software architectures.
+With a hands-on foundation from technical high school and an analytical focus from Computer Engineering, I work at the intersection of the digital and physical worlds—where software comes to life on hardware.
+
+Currently focused on **embedded systems, low-level firmware (C/C++, Assembly), and Industry 4.0 automation**, combining low-level programming with operational project planning and teamwork.
 
 ---
 
