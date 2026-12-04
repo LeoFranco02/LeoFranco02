@@ -13,7 +13,7 @@ Currently focused on **embedded systems, low-level firmware (C/C++, Assembly), a
 | **Languages** | C, C++, Assembly (MPASM), Python, Java |
 | **Microcontrollers & Hardware** | ARM Cortex-M3 (NXP LPC1769), PIC (PIC16F887), Analog/Digital Signal Conditioning |
 | **Peripherals & Control** | ADC, DAC, DMA, PWM, Timers, NVIC/Interrupts, PID Closed-Loop Control |
-| **Tools & Workflows** | Git / GitHub, Linux (Ubuntu), MPLAB X, VS Code, Google Test |
+| **Tools & Workflows** | Git/GitHub, Linux (Ubuntu), MCUXpresso IDE, MPLAB X, VS Code, Google Test |
 
 ---
 
